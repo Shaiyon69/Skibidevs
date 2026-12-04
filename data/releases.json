@@ -485,6 +485,44 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v2.6.0",
+        "date": "2026-12-04T11:58:51Z",
+        "notes": "## New\n\n- Add the nxm link handler and FOMOD installer\n- Deploy REDmods and add Cyberpunk launch needs\n- Add Nexus Mods games to the Mod Manager\n- Add a Mod Manager page for Thunderstore games\n\n## Fixed\n\n- Keep copy times and retry a REDmod run that died\n- Take the Web API token from the login cookie\n- Report a failed SMAPI update as failed\n- Stop a repeat Nexus app import from emptying mod files\n- Let HTML5 drag events through the main webview\n- Stop forcing PROTON_LOG on every launch\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.6.0",
+        "assets": [
+          {
+            "name": "chimaera-2.6.0-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-amd64.AppImage",
+            "size": 56019448
+          },
+          {
+            "name": "chimaera-2.6.0-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-2.6.0-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-setup.exe",
+            "size": 44420973
+          },
+          {
+            "name": "chimaera-2.6.0-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/latest.json",
+            "size": 1800
+          }
+        ]
+      },
+      {
         "tag": "v2.5.4",
         "date": "2026-11-26T00:08:32Z",
         "notes": "## New\n\n- Run Bloodborne and Horizon on Linux too\n",
@@ -823,44 +861,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.2.0/latest.json",
             "size": 2751
-          }
-        ]
-      },
-      {
-        "tag": "v2.1.2",
-        "date": "2026-11-12T05:42:12Z",
-        "notes": "Chimaera v2.1.2",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.1.2",
-        "assets": [
-          {
-            "name": "chimaera-2.1.2-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/chimaera-2.1.2-amd64.AppImage",
-            "size": 189037048
-          },
-          {
-            "name": "chimaera-2.1.2-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/chimaera-2.1.2-amd64.AppImage.sig",
-            "size": 440
-          },
-          {
-            "name": "chimaera-2.1.2-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/chimaera-2.1.2-setup.exe",
-            "size": 41793049
-          },
-          {
-            "name": "chimaera-2.1.2-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/chimaera-2.1.2-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/Chimaera-Setup.exe",
-            "size": 4743680
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.1.2/latest.json",
-            "size": 1301
           }
         ]
       }
