@@ -1,15 +1,15 @@
 {
-  "version": "2.7.0",
-  "notes": "## New\n\n- Send the Rich Presence lines to Messapp friends\n- Show the running game on Discord\n- Fetch a game's catalogue when it joins the library\n- Track Bloodborne playtime and trophies\n- Add a Linux XDG autostart entry\n\n## Fixed\n\n- Resend the status so a restarted Discord shows it again\n- Refresh the community login so achievements sync again\n- Stop sending the User-Agent hosters now block\n- Show a resumed torrent as active while it checks files\n- Retry a root-owned plugin install through pkexec\n- Time out 7-Zip listings and list 4 archives at once",
-  "pub_date": "2026-12-05T09:21:26.781Z",
+  "version": "2.7.1",
+  "notes": "## Fixed\n\n- Pass bare event payloads through the electron shim",
+  "pub_date": "2026-12-06T03:24:26.020Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakZmV2hUdHFhOVFFY1JTUDRMSjlqZTgwZ0VFRlZMNzIyNXV1VTBqSExVbFRkbHJscURSdmlvSm92MlNNQ0RGWkNwcnJZLzZyKzZ4ejNVYlFKSHh1N1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyMjc2CWZpbGU6Q2hpbWFlcmFfMi43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNy4wCnJxM055d2FSbGEzSXdUazNnUjNURXQ0elRWYU1VOVV3NGs4RXZYQTlkRnFBTG5vZ0k3bnpsMmpQbTU3SGs5M05ZSEEvRlNxWHhmZ2lIaTdGL3BhUEN3PT0K",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.0/chimaera-2.7.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakpDRmJpTXMxNnl0WnQ3engrY1ZlSVpFb25TNm5Xc3BDWVFWMExHL0d1SEI3d0JUUk9KU3ZMaEw2QytuaDNDSjZtQ0VsV0RUODE2eXB2YXpUdEFFVkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzM3CWZpbGU6Q2hpbWFlcmFfMi43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNy4xCjIyNGo0L3FRZjJZN0Y0KzNybG1zbkU3cUdmS3AxZUF3SXprRmhGWmhtL0hLVzI3MGlnODgzZXRKRHlKMkd3bVBDWFJ4Qjg2M3psdVd6MEloSWhRQ0JnPT0K",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZak95WjkwOStQdmpSdGIyUGs4aWxUeTVIemcvaEMwTnNidUN1RzJ4UUVqVXhnVGgrbkg1Z2FibWNWVlNxWnhib1Jrb1dxY0Ruc1I2YW1XN2tramF4MkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYyMTYyCWZpbGU6Q2hpbWFlcmFfMi43LjBfYW1kNjQuQXBwSW1hZ2UKUjZyZ01hdkt0eUc0dzVBMHBjZHZqcnRpQjFCb21vbUw2bTBhZVRsWHBhV24wY3U1bkU2U1huOEVoR05MdTRBQWJVeUsxYmg0YUlXZng0b25KUzB4QVE9PQo=",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.0/chimaera-2.7.0-amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZak9nMVFvNEVCT2FWd21HRnFoYWVMRkhzald3Q2NkaEhiQk1DQWhzS2djYTFPbWdoZ29GYXp1VkYwY2ZBTDZsWTRZekVGTEhkVmhMRW1Qa01UcjQ2b3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDc5CWZpbGU6Q2hpbWFlcmFfMi43LjFfYW1kNjQuQXBwSW1hZ2UKYWJMS3pySlV1Mld2M3ZvSFM4RWdmT0IvVFFrb1BoL0wxNFBGdmR0T1FUTHhidEUyaXN6NnJGNm1pb0RxNGtRTGNWY3dUZ1JnSjlObkFlVFhRTThjQUE9PQo=",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage"
     }
   }
 }

@@ -485,6 +485,44 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v2.7.1",
+        "date": "2026-12-06T03:24:28Z",
+        "notes": "## Fixed\n\n- Pass bare event payloads through the electron shim\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.7.1",
+        "assets": [
+          {
+            "name": "chimaera-2.7.1-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage",
+            "size": 59308536
+          },
+          {
+            "name": "chimaera-2.7.1-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-2.7.1-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe",
+            "size": 44456215
+          },
+          {
+            "name": "chimaera-2.7.1-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/latest.json",
+            "size": 1360
+          }
+        ]
+      },
+      {
         "tag": "v2.7.0",
         "date": "2026-12-05T09:21:30Z",
         "notes": "## New\n\n- Send the Rich Presence lines to Messapp friends\n- Show the running game on Discord\n- Fetch a game's catalogue when it joins the library\n- Track Bloodborne playtime and trophies\n- Add a Linux XDG autostart entry\n\n## Fixed\n\n- Resend the status so a restarted Discord shows it again\n- Refresh the community login so achievements sync again\n- Stop sending the User-Agent hosters now block\n- Show a resumed torrent as active while it checks files\n- Retry a root-owned plugin install through pkexec\n- Time out 7-Zip listings and list 4 archives at once\n",
@@ -823,44 +861,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.1/latest.json",
             "size": 1426
-          }
-        ]
-      },
-      {
-        "tag": "v2.3.0",
-        "date": "2026-11-22T04:11:16Z",
-        "notes": "## New\n\n- List friends who are playing first and remember the order\n- Add a mini grid view\n- Clear completed downloads from the list\n- Link an Epic Games account and sync owned games, playtime and achievements\n- What's new panel with release notes written from the commits since the last version\n- Show tier badges on every platform, in the game hero and library\n\n## Fixed\n\n- Batch Datanodes checks in one window and rank Datanodes last\n- Count GOG and Epic playtime for the review gate and Big Picture profile\n- Keep a new sync's cancel flag when the previous sync finishes\n- Retry failed lookups after 5 minutes and skip requests for cards that left the screen\n\n## Faster\n\n- Keep ProtonDB answers on disk for a week\n- Open game pages from cache and prefetch on hover\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.3.0",
-        "assets": [
-          {
-            "name": "chimaera-2.3.0-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/chimaera-2.3.0-amd64.AppImage",
-            "size": 188979704
-          },
-          {
-            "name": "chimaera-2.3.0-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/chimaera-2.3.0-amd64.AppImage.sig",
-            "size": 440
-          },
-          {
-            "name": "chimaera-2.3.0-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/chimaera-2.3.0-setup.exe",
-            "size": 41843700
-          },
-          {
-            "name": "chimaera-2.3.0-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/chimaera-2.3.0-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/Chimaera-Setup.exe",
-            "size": 4748288
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.0/latest.json",
-            "size": 2103
           }
         ]
       }
