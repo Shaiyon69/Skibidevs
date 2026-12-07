@@ -1,15 +1,15 @@
 {
-  "version": "2.7.1",
-  "notes": "## Fixed\n\n- Pass bare event payloads through the electron shim",
-  "pub_date": "2026-12-06T03:24:26.020Z",
+  "version": "2.7.2",
+  "notes": "## New\n\n- Run mod installs in parallel and show the count\n\n## Fixed\n\n- Add the mod loader when a profile has none",
+  "pub_date": "2026-12-07T02:24:27.844Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakpDRmJpTXMxNnl0WnQ3engrY1ZlSVpFb25TNm5Xc3BDWVFWMExHL0d1SEI3d0JUUk9KU3ZMaEw2QytuaDNDSjZtQ0VsV0RUODE2eXB2YXpUdEFFVkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MzM3CWZpbGU6Q2hpbWFlcmFfMi43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNy4xCjIyNGo0L3FRZjJZN0Y0KzNybG1zbkU3cUdmS3AxZUF3SXprRmhGWmhtL0hLVzI3MGlnODgzZXRKRHlKMkd3bVBDWFJ4Qjg2M3psdVd6MEloSWhRQ0JnPT0K",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakhkWjAxQW5ydnVjUEozWUUyMmMrS3h6a1dwK3FRcFVjMnFUUFc3azl5RDdyckx5Q3dEQmxqSTgxcTlFUEYzNlprbktkV3g0bXVxSE02TFdoZ25pOXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjEwMTUxCWZpbGU6Q2hpbWFlcmFfMi43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNy4yCis3Z2FsVXhDdUh2MnRoOXJRTHhQY29CeVZzVjR0cmpQTHRYc28wZ05jYTlKZXdKa3lYWlFyWE1FclZxS1U2ZUQ1OGRVY2J6RmdTMnI4MWhuR0tTS0JRPT0K",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.2/chimaera-2.7.2-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZak9nMVFvNEVCT2FWd21HRnFoYWVMRkhzald3Q2NkaEhiQk1DQWhzS2djYTFPbWdoZ29GYXp1VkYwY2ZBTDZsWTRZekVGTEhkVmhMRW1Qa01UcjQ2b3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTI3MDc5CWZpbGU6Q2hpbWFlcmFfMi43LjFfYW1kNjQuQXBwSW1hZ2UKYWJMS3pySlV1Mld2M3ZvSFM4RWdmT0IvVFFrb1BoL0wxNFBGdmR0T1FUTHhidEUyaXN6NnJGNm1pb0RxNGtRTGNWY3dUZ1JnSjlObkFlVFhRTThjQUE9PQo=",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZak5JRW0wRndwVkFkdk9PSXh3UGg2OHgyWHhCZXhpai9kdHdBL3MvYlJUSXIyaDFyUzI3ZkRPZzFjRUZCbmY3WVRtNWlkaFJrd2N5MVJ1RE1jdE5OSGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjEwMDgxCWZpbGU6Q2hpbWFlcmFfMi43LjJfYW1kNjQuQXBwSW1hZ2UKQnJxU2t4ZUlRTDZscjF3ZkJ0NmNDd0xWbjRPT0dpbG9UNFVxUVpoWFg3R05UbHl5TlQ0bUtIbUhNS29pSHNjbzdCK0hENGN6THdVS2lyZjVlL2JlQ3c9PQo=",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.2/chimaera-2.7.2-amd64.AppImage"
     }
   }
 }
