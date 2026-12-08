@@ -867,6 +867,49 @@
     ],
     "Shaiyon69/Nyxplorer:": [
       {
+        "tag": "v1.0.2",
+        "date": "2026-12-07T20:04:14Z",
+        "notes": "Nyxplorer 1.0.2, based on [Files v4.4](https://github.com/files-community/Files/releases/tag/v4.4).\r\n\r\n**Install:** download `Nyxplorer-Setup-1.0.2.0-x64.exe` and run it.\r\nWindows may show *\"Windows protected your PC\"* because Nyxplorer is signed with its own certificate: choose **More info → Run anyway**.\r\n\r\nInstalled copies update themselves from this page. Source for this release: https://github.com/Shaiyon69/Nyxplorer",
+        "url": "https://github.com/Shaiyon69/Nyxplorer/releases/tag/v1.0.2",
+        "assets": [
+          {
+            "name": "Microsoft.VCLibs.x64.14.00.appx",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Microsoft.VCLibs.x64.14.00.appx",
+            "size": 896581
+          },
+          {
+            "name": "Microsoft.VCLibs.x64.14.00.Desktop.appx",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Microsoft.VCLibs.x64.14.00.Desktop.appx",
+            "size": 6757465
+          },
+          {
+            "name": "Microsoft.WindowsAppRuntime.2.msix",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Microsoft.WindowsAppRuntime.2.msix",
+            "size": 50489779
+          },
+          {
+            "name": "Nyxplorer-Setup-1.0.2.0-x64.exe",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Nyxplorer-Setup-1.0.2.0-x64.exe",
+            "size": 151242216
+          },
+          {
+            "name": "Nyxplorer.appinstaller",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Nyxplorer.appinstaller",
+            "size": 1367
+          },
+          {
+            "name": "Nyxplorer.cer",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Nyxplorer.cer",
+            "size": 1034
+          },
+          {
+            "name": "Nyxplorer_1.0.2.0_x64.msixbundle",
+            "url": "https://github.com/Shaiyon69/Nyxplorer/releases/download/v1.0.2/Nyxplorer_1.0.2.0_x64.msixbundle",
+            "size": 32147864
+          }
+        ]
+      },
+      {
         "tag": "v1.0.1",
         "date": "2026-10-12T15:49:07Z",
         "notes": "Nyxplorer 1.0.1, based on [Files v4.3](https://github.com/files-community/Files/releases/tag/v4.3).\r\n\r\n**Install:** download `Nyxplorer-Setup-1.0.1.0-x64.exe` and run it.\r\nWindows may show *\"Windows protected your PC\"* because Nyxplorer is signed with its own certificate: choose **More info → Run anyway**.\r\n\r\nInstalled copies update themselves from this page. Source for this release: https://github.com/Shaiyon69/Nyxplorer",
