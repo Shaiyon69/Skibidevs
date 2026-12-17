@@ -485,6 +485,44 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v2.8.0",
+        "date": "2026-12-17T01:33:16Z",
+        "notes": "## New\n\n- Redesign the app and give chats reactions and security screens\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.8.0",
+        "assets": [
+          {
+            "name": "chimaera-2.8.0-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/chimaera-2.8.0-amd64.AppImage",
+            "size": 58497528
+          },
+          {
+            "name": "chimaera-2.8.0-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/chimaera-2.8.0-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-2.8.0-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/chimaera-2.8.0-setup.exe",
+            "size": 43662380
+          },
+          {
+            "name": "chimaera-2.8.0-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/chimaera-2.8.0-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.0/latest.json",
+            "size": 1370
+          }
+        ]
+      },
+      {
         "tag": "v2.7.2",
         "date": "2026-12-07T02:24:31Z",
         "notes": "## New\n\n- Run mod installs in parallel and show the count\n\n## Fixed\n\n- Add the mod loader when a profile has none\n",
@@ -823,44 +861,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/latest.json",
             "size": 1494
-          }
-        ]
-      },
-      {
-        "tag": "v2.3.2",
-        "date": "2026-11-22T09:24:53Z",
-        "notes": "## Fixed\n\n- Only fail the AppImage repack on missing libraries\n- Run the Linux AppImage on the system WebKitGTK\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.3.2",
-        "assets": [
-          {
-            "name": "chimaera-2.3.2-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/chimaera-2.3.2-amd64.AppImage",
-            "size": 54987256
-          },
-          {
-            "name": "chimaera-2.3.2-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/chimaera-2.3.2-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.3.2-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/chimaera-2.3.2-setup.exe",
-            "size": 41844583
-          },
-          {
-            "name": "chimaera-2.3.2-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/chimaera-2.3.2-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/Chimaera-Setup.exe",
-            "size": 4748288
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.3.2/latest.json",
-            "size": 1410
           }
         ]
       }
