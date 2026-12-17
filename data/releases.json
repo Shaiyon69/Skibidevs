@@ -485,6 +485,44 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v2.8.1",
+        "date": "2026-12-17T02:47:50Z",
+        "notes": "## Fixed\n\n- Stop the app freezing while scrolling the library\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.8.1",
+        "assets": [
+          {
+            "name": "chimaera-2.8.1-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/chimaera-2.8.1-amd64.AppImage",
+            "size": 58489336
+          },
+          {
+            "name": "chimaera-2.8.1-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/chimaera-2.8.1-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-2.8.1-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/chimaera-2.8.1-setup.exe",
+            "size": 43660087
+          },
+          {
+            "name": "chimaera-2.8.1-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/chimaera-2.8.1-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.1/latest.json",
+            "size": 1359
+          }
+        ]
+      },
+      {
         "tag": "v2.8.0",
         "date": "2026-12-17T01:33:16Z",
         "notes": "## New\n\n- Most of the app has a fresh look, including Home, Library, Downloads, Achievements, Notifications, Profile, the theme editor and Mods\n- Home shows the games you can continue and what your friends are playing\n- Library has a list view and a recently played section\n- React to messages in Friends, reply to them and edit your own\n- Unsend a message for everyone, or hide it on your device only\n\n## Faster\n\n- The Mods page opens faster, because the Nexus game list loads from your device and updates in the background\n- The random game button loads its game lists faster the first time you use it\n\n## Fixed\n\n- Bundled games no longer keep outdated artwork in your library\n",
@@ -823,44 +861,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.1/latest.json",
             "size": 1376
-          }
-        ]
-      },
-      {
-        "tag": "v2.4.0",
-        "date": "2026-11-22T10:18:37Z",
-        "notes": "## New\n\n- Redesign hero meta, genres and playtime with banner accent\n- Find emulator saves inside Wine/Proton prefixes on Linux\n\n## Fixed\n\n- Only fail the AppImage repack on missing libraries\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.4.0",
-        "assets": [
-          {
-            "name": "chimaera-2.4.0-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/chimaera-2.4.0-amd64.AppImage",
-            "size": 54991352
-          },
-          {
-            "name": "chimaera-2.4.0-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/chimaera-2.4.0-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.4.0-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/chimaera-2.4.0-setup.exe",
-            "size": 41852770
-          },
-          {
-            "name": "chimaera-2.4.0-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/chimaera-2.4.0-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/Chimaera-Setup.exe",
-            "size": 4748288
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.4.0/latest.json",
-            "size": 1494
           }
         ]
       }
