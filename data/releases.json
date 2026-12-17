@@ -485,6 +485,44 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v2.8.3",
+        "date": "2026-12-17T05:27:33Z",
+        "notes": "## Fixed\n\n- Smooth out jagged game icons\n- Clean up rough card edges and dim the search bar behind dialogs\n- Stop a rebuild from crashing a running app\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.8.3",
+        "assets": [
+          {
+            "name": "chimaera-2.8.3-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-amd64.AppImage",
+            "size": 58522104
+          },
+          {
+            "name": "chimaera-2.8.3-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-2.8.3-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-setup.exe",
+            "size": 43679274
+          },
+          {
+            "name": "chimaera-2.8.3-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/latest.json",
+            "size": 1451
+          }
+        ]
+      },
+      {
         "tag": "v2.8.2",
         "date": "2026-12-17T04:20:28Z",
         "notes": "## Fixed\n\n- Show every unlock over the game\n",
@@ -823,44 +861,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.1/latest.json",
             "size": 1368
-          }
-        ]
-      },
-      {
-        "tag": "v2.5.0",
-        "date": "2026-11-22T12:03:28Z",
-        "notes": "## New\n\n- Tie custom games to a Steam appid for their achievements\n\n## Fixed\n\n- Drop the clipped focus outline on the search input\n\n## Faster\n\n- Reuse one Hydra API client and shorten the suggestion debounce\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.5.0",
-        "assets": [
-          {
-            "name": "chimaera-2.5.0-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/chimaera-2.5.0-amd64.AppImage",
-            "size": 54987256
-          },
-          {
-            "name": "chimaera-2.5.0-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/chimaera-2.5.0-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.5.0-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/chimaera-2.5.0-setup.exe",
-            "size": 41854447
-          },
-          {
-            "name": "chimaera-2.5.0-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/chimaera-2.5.0-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/Chimaera-Setup.exe",
-            "size": 4748288
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.0/latest.json",
-            "size": 1513
           }
         ]
       }
