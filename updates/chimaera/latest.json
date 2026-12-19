@@ -1,15 +1,15 @@
 {
-  "version": "2.8.3",
-  "notes": "## Fixed\n\n- Smooth out jagged game icons\n- Clean up rough card edges and dim the search bar behind dialogs\n- Stop a rebuild from crashing a running app",
-  "pub_date": "2026-12-17T05:27:29.954Z",
+  "version": "2.9.0",
+  "notes": "## New\n\n- Open mod lists and details instantly and fit small windows\n- Show page-shaped placeholders while loading\n- Add springy motion and reveal cards on scroll\n- Redesign the game launch window\n\n## Fixed\n\n- Run games added as .sh scripts and track their playtime\n\n## Faster\n\n- Preload pages and skip needless redraws\n- Stop one game's mod list download from blocking another\n- Load large game art faster by keeping scaled copies",
+  "pub_date": "2026-12-19T00:18:41.807Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakFwdXV6YjZIdi8zcGJocWlXOXlFWEVpdzVQV29TYVg4NUg1d0tSdFIwYW13NDlTRU5NZDNaWVlOcE90ZDZuTGV0aW1RdE9QbEttR3B4aFpKTkJxZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1MTUwCWZpbGU6Q2hpbWFlcmFfMi44LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuOC4zClI1VDdveld0SWtpUUV0TDI4bG1ZVHlyUWJwc3NWNTdGUVpjbFprQU1YQU1KVGRDSXhVQUljNWc3QWhkWXZjY0hWbVB2Tmx3aTh4eXNCZVN5TzdQeUNRPT0K",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakthL292NmZWNnFLclcrakE0K1NqWWNPSG5JTHNuSitxeThEcVN0RG1UQUFFQkRKQUpxMlZDcjQ5SU9zSHI2RFFPQWRpVk1YdDZPdGZ5RU1Wd2IyVkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM5MTgyCWZpbGU6Q2hpbWFlcmFfMi45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuOS4wCkhYQkE4Q25IcFFvYkVUaGdRampiYk5ZSThOVi9iSmRLcVlKajFoUHdOTFllYnZZbkNObTVEbzdUUVZ1cjMxM3BNeG1oVG95U1hCQlUyUlhldU1NNkNnPT0K",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.9.0/chimaera-2.9.0-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakNhSkJWMjMvTFloL09KUjlnb2JOYmJpMmthWjluYllyRUVRV0dWMjVoZVoxVmtsSVBnZnZoY0xsRHppeVZhc2JGUXRoY0YxSnZvZnlpTnpxbTlHQWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1MDMzCWZpbGU6Q2hpbWFlcmFfMi44LjNfYW1kNjQuQXBwSW1hZ2UKYW85TUJHTXQ2cmNmUzJGWEFuODZ5bEpYMmtVNHFJanJlL3NNTHdiQ0ROdFBXVWNOYld3Y0d1RHFDWGpZRGh2aXprUTlKV2gzeGZkaUlTWG9VUXZLQnc9PQo=",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.8.3/chimaera-2.8.3-amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakpQWkI4QWRCYytRY2dTYlJkWFpHS3pVYXR6QzdvaFBubHcrUlpYRHdQTkoxOHYwQzNyNkhoS0NTbjBKZFZNSFJhbElKZkJjblFrNVFzbDJqRGkrSEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM5NTAxCWZpbGU6Q2hpbWFlcmFfMi45LjBfYW1kNjQuQXBwSW1hZ2UKcCsrYTFsQTFENEI3REFlYzdiWEFBKzduV2gvYmxDZW9SdmJua3UwQnI2c2Y4ZWNwN0h0ZWp5eFZ6VWVhaGpxdzI2dzU3eFNZN3FwSDJIWEc1WFJXQnc9PQo=",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.9.0/chimaera-2.9.0-amd64.AppImage"
     }
   }
 }
