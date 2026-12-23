@@ -130,7 +130,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     ${text(row)}<span class="get">${row.action}</span>
                 </a>` : `
                 <div class="dl-row">${text(row)}${row.muted ? `<span class="get is-muted">${row.muted}</span>` : ''}</div>`)).join('')
-            : '<p class="meta">Coming soon. Downloads show up here once the first build is published.</p>';
+            : `<p class="meta">${app.deprecated ? 'No downloads: this app is deprecated.' : 'Coming soon. Downloads show up here once the first build is published.'}</p>`;
         document.getElementById('downloadPanel').hidden = false;
     };
 
@@ -292,7 +292,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                     <p class="eyebrow">Apptic</p>
                     <h1>${esc(app.name)}</h1>
                     <p class="tagline">${esc(app.tagline)}</p>
-                    <p class="meta" id="releaseMeta">${esc(SD.platformsOf(app).join(' · ') || 'In the works')}</p>
+                    <p class="meta" id="releaseMeta">${esc(SD.platformsOf(app).join(' · ') || (app.deprecated ? 'Deprecated' : 'In the works'))}</p>
                     <div class="get-box" id="getBox" aria-live="polite"></div>
                 </div>
             </header>
@@ -319,6 +319,11 @@ document.addEventListener('DOMContentLoaded', async () => {
             app.web ? `<a class="btn${app.repo ? ' btn-ghost' : ''} btn-lg" href="${esc(app.web)}" rel="noopener">Open in browser</a>` : ''
         ].join('');
 
+        if (app.deprecated) {
+            getBox.innerHTML = `<p class="meta">${esc(app.deprecated)} <a href="/Skibidevs/apptic/?app=chimaera">Get Chimaera</a></p>`;
+            dockPrimary(app);
+            return;
+        }
         if (!app.repo) {
             getBox.innerHTML = extras
                 ? `<div class="actions">${extras}</div>${app.web ? '<p class="meta">Desktop and phone downloads are coming soon.</p>' : ''}`

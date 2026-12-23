@@ -17,46 +17,6 @@
       "group": "ecosystem"
     },
     {
-      "id": "messapp",
-      "color": "#3b82f6",
-      "name": "Messapp",
-      "tagline": "Chat, calls and servers for the group.",
-      "description": "Realtime messaging with encrypted DMs, voice and video calls, servers and media. Install it on Windows, Linux or Android.",
-      "icon": "/Skibidevs/assets/img/apps/messapp.png",
-      "repo": "Shaiyon69/Skibidevs",
-      "tagPrefix": "messapp-",
-      "assets": {
-        "windows": "^Messapp-Setup\\.exe$",
-        "linux": "^messapp.*\\.AppImage$",
-        "android": "^messapp.*\\.apk$"
-      },
-      "screenshots": [
-        {
-          "src": "/Skibidevs/assets/img/shots/messapp/dashboard.png",
-          "caption": "Friends list and direct messages"
-        },
-        {
-          "src": "/Skibidevs/assets/img/shots/messapp/servers.png",
-          "caption": "Servers with text and voice channels"
-        },
-        {
-          "src": "/Skibidevs/assets/img/shots/messapp/calling.png",
-          "caption": "Voice and video calls"
-        },
-        {
-          "src": "/Skibidevs/assets/img/shots/messapp/lightbox.png",
-          "caption": "Media viewer for shared photos and videos"
-        },
-        {
-          "src": "/Skibidevs/assets/img/shots/messapp/profile.png",
-          "caption": "Profile settings"
-        }
-      ],
-      "featured": true,
-      "group": "ecosystem",
-      "updater": true
-    },
-    {
       "id": "convallaria",
       "color": "#f472b6",
       "name": "Convallaria",
@@ -90,7 +50,7 @@
       "color": "#a78bfa",
       "name": "Chimaera",
       "tagline": "A game launcher with friends built in.",
-      "description": "Library, downloads, cloud save backups to Google Drive and a Friends tab that talks to Messapp.",
+      "description": "Library, downloads, cloud save backups to Google Drive and a Friends tab with encrypted chats and groups.",
       "icon": "/Skibidevs/assets/img/apps/chimaera.png",
       "repo": "Shaiyon69/Skibidevs",
       "tagPrefix": "chimaera-",
@@ -175,6 +135,38 @@
         {
           "src": "/Skibidevs/assets/img/shots/teyvault/sync-dark.png",
           "caption": "Share wish history from PC to phone with a PIN"
+        }
+      ],
+      "group": "ecosystem"
+    },
+    {
+      "id": "messapp",
+      "color": "#3b82f6",
+      "name": "Messapp",
+      "tagline": "Chat, calls and servers for the group.",
+      "description": "Realtime messaging with encrypted DMs, voice and video calls, servers and media. Messapp is deprecated: chat now lives in Chimaera's Friends tab, so downloads are gone.",
+      "icon": "/Skibidevs/assets/img/apps/messapp.png",
+      "deprecated": "Chat now lives in Chimaera's Friends tab.",
+      "screenshots": [
+        {
+          "src": "/Skibidevs/assets/img/shots/messapp/dashboard.png",
+          "caption": "Friends list and direct messages"
+        },
+        {
+          "src": "/Skibidevs/assets/img/shots/messapp/servers.png",
+          "caption": "Servers with text and voice channels"
+        },
+        {
+          "src": "/Skibidevs/assets/img/shots/messapp/calling.png",
+          "caption": "Voice and video calls"
+        },
+        {
+          "src": "/Skibidevs/assets/img/shots/messapp/lightbox.png",
+          "caption": "Media viewer for shared photos and videos"
+        },
+        {
+          "src": "/Skibidevs/assets/img/shots/messapp/profile.png",
+          "caption": "Profile settings"
         }
       ],
       "group": "ecosystem"

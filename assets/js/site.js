@@ -125,7 +125,8 @@ window.SD = (function () {
     // The pill is part of the tile link: downloads always go through the app page, which explains unsigned installers first.
     const appCard = (app, extraClass = '') => {
         let action = '<span class="get is-muted">Soon</span>';
-        if (app.repo) action = '<span class="get">Download</span>';
+        if (app.deprecated) action = '<span class="get is-muted">Deprecated</span>';
+        else if (app.repo) action = '<span class="get">Download</span>';
         else if (app.play) action = '<span class="get">Play</span>';
         else if (app.web) action = '<span class="get">Open</span>';
         const chips = platformsOf(app).map((name) => `<span class="chip">${esc(name)}</span>`).join('');
@@ -137,7 +138,7 @@ window.SD = (function () {
                     <span class="app-name">${esc(app.name)} <span class="version" data-version="${esc(app.id)}"></span></span>
                     <span class="tagline">${esc(app.tagline)}</span>
                 </span>
-                <span class="chips">${chips || '<span class="chip">In the works</span>'}</span>
+                <span class="chips">${chips || `<span class="chip">${app.deprecated ? 'Deprecated' : 'In the works'}</span>`}</span>
             </a>`;
     };
 
