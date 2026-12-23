@@ -96,7 +96,8 @@
       "tagPrefix": "chimaera-",
       "assets": {
         "windows": "^Chimaera-Setup\\.exe$",
-        "linux": "^chimaera-.*\\.AppImage$"
+        "linux": "^chimaera-.*\\.AppImage$",
+        "android": "^chimaera-.*\\.apk$"
       },
       "featured": true,
       "screenshots": [
