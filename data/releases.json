@@ -56,434 +56,50 @@
         ]
       }
     ],
-    "Shaiyon69/Skibidevs:messapp-": [
-      {
-        "tag": "v1.8.0",
-        "date": "2026-11-22T08:33:11Z",
-        "notes": "Messapp v1.8.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.8.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/latest.json",
-            "size": 1297
-          },
-          {
-            "name": "MessApp-Android-v1.8.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Android-v1.8.0.apk",
-            "size": 3171476
-          },
-          {
-            "name": "MessApp-Linux-v1.8.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Linux-v1.8.0.AppImage",
-            "size": 83679736
-          },
-          {
-            "name": "MessApp-Linux-v1.8.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Linux-v1.8.0.deb",
-            "size": 5262108
-          },
-          {
-            "name": "MessApp-Linux-v1.8.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Linux-v1.8.0.sig",
-            "size": 436
-          },
-          {
-            "name": "Messapp-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/Messapp-Setup.exe",
-            "size": 4731392
-          },
-          {
-            "name": "MessApp-Windows-v1.8.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Windows-v1.8.0.exe",
-            "size": 4171498
-          },
-          {
-            "name": "MessApp-Windows-v1.8.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.8.0/MessApp-Windows-v1.8.0.sig",
-            "size": 436
-          }
-        ]
-      },
-      {
-        "tag": "v1.7.0",
-        "date": "2026-11-12T05:25:43Z",
-        "notes": "Messapp v1.7.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.7.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/latest.json",
-            "size": 1297
-          },
-          {
-            "name": "MessApp-Android-v1.7.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Android-v1.7.0.apk",
-            "size": 3169787
-          },
-          {
-            "name": "MessApp-Linux-v1.7.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Linux-v1.7.0.AppImage",
-            "size": 83675640
-          },
-          {
-            "name": "MessApp-Linux-v1.7.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Linux-v1.7.0.deb",
-            "size": 5255654
-          },
-          {
-            "name": "MessApp-Linux-v1.7.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Linux-v1.7.0.sig",
-            "size": 436
-          },
-          {
-            "name": "Messapp-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/Messapp-Setup.exe",
-            "size": 4725760
-          },
-          {
-            "name": "MessApp-Windows-v1.7.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Windows-v1.7.0.exe",
-            "size": 4130334
-          },
-          {
-            "name": "MessApp-Windows-v1.7.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.7.0/MessApp-Windows-v1.7.0.sig",
-            "size": 436
-          }
-        ]
-      },
-      {
-        "tag": "v1.6.2",
-        "date": "2026-11-10T22:25:53Z",
-        "notes": "Messapp v1.6.2",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.6.2",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/latest.json",
-            "size": 1297
-          },
-          {
-            "name": "MessApp-Android-v1.6.2.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Android-v1.6.2.apk",
-            "size": 3165568
-          },
-          {
-            "name": "MessApp-Linux-v1.6.2.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Linux-v1.6.2.AppImage",
-            "size": 83675640
-          },
-          {
-            "name": "MessApp-Linux-v1.6.2.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Linux-v1.6.2.deb",
-            "size": 5251028
-          },
-          {
-            "name": "MessApp-Linux-v1.6.2.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Linux-v1.6.2.sig",
-            "size": 436
-          },
-          {
-            "name": "Messapp-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/Messapp-Setup.exe",
-            "size": 4730880
-          },
-          {
-            "name": "MessApp-Windows-v1.6.2.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Windows-v1.6.2.exe",
-            "size": 4126918
-          },
-          {
-            "name": "MessApp-Windows-v1.6.2.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.2/MessApp-Windows-v1.6.2.sig",
-            "size": 436
-          }
-        ]
-      },
-      {
-        "tag": "v1.6.1",
-        "date": "2026-11-10T14:23:02Z",
-        "notes": "Messapp v1.6.1",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.6.1",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.6.1.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Android-v1.6.1.apk",
-            "size": 3165558
-          },
-          {
-            "name": "MessApp-Linux-v1.6.1.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Linux-v1.6.1.AppImage",
-            "size": 83466744
-          },
-          {
-            "name": "MessApp-Linux-v1.6.1.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Linux-v1.6.1.deb",
-            "size": 5248138
-          },
-          {
-            "name": "MessApp-Linux-v1.6.1.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Linux-v1.6.1.sig",
-            "size": 420
-          },
-          {
-            "name": "Messapp-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/Messapp-Setup.exe",
-            "size": 4730880
-          },
-          {
-            "name": "MessApp-Windows-v1.6.1.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Windows-v1.6.1.exe",
-            "size": 4126228
-          },
-          {
-            "name": "MessApp-Windows-v1.6.1.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.1/MessApp-Windows-v1.6.1.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.6.0",
-        "date": "2026-11-10T11:16:45Z",
-        "notes": "Messapp v1.6.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.6.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.6.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Android-v1.6.0.apk",
-            "size": 3165504
-          },
-          {
-            "name": "MessApp-Linux-v1.6.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Linux-v1.6.0.AppImage",
-            "size": 83466744
-          },
-          {
-            "name": "MessApp-Linux-v1.6.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Linux-v1.6.0.deb",
-            "size": 5246492
-          },
-          {
-            "name": "MessApp-Linux-v1.6.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Linux-v1.6.0.sig",
-            "size": 420
-          },
-          {
-            "name": "MessApp-Windows-v1.6.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Windows-v1.6.0.exe",
-            "size": 4112565
-          },
-          {
-            "name": "MessApp-Windows-v1.6.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.6.0/MessApp-Windows-v1.6.0.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.5.0",
-        "date": "2026-11-09T00:32:25Z",
-        "notes": "Messapp v1.5.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.5.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.5.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Android-v1.5.0.apk",
-            "size": 6561660
-          },
-          {
-            "name": "MessApp-Linux-v1.5.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Linux-v1.5.0.AppImage",
-            "size": 83462648
-          },
-          {
-            "name": "MessApp-Linux-v1.5.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Linux-v1.5.0.deb",
-            "size": 5245068
-          },
-          {
-            "name": "MessApp-Linux-v1.5.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Linux-v1.5.0.sig",
-            "size": 420
-          },
-          {
-            "name": "MessApp-Windows-v1.5.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Windows-v1.5.0.exe",
-            "size": 4110415
-          },
-          {
-            "name": "MessApp-Windows-v1.5.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.5.0/MessApp-Windows-v1.5.0.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.4.0",
-        "date": "2026-11-03T13:23:21Z",
-        "notes": "Messapp v1.4.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.4.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.4.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Android-v1.4.0.apk",
-            "size": 6559839
-          },
-          {
-            "name": "MessApp-Linux-v1.4.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Linux-v1.4.0.AppImage",
-            "size": 83339768
-          },
-          {
-            "name": "MessApp-Linux-v1.4.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Linux-v1.4.0.deb",
-            "size": 5126348
-          },
-          {
-            "name": "MessApp-Linux-v1.4.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Linux-v1.4.0.sig",
-            "size": 420
-          },
-          {
-            "name": "MessApp-Windows-v1.4.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Windows-v1.4.0.exe",
-            "size": 4072026
-          },
-          {
-            "name": "MessApp-Windows-v1.4.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.4.0/MessApp-Windows-v1.4.0.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.3.0",
-        "date": "2026-11-02T19:45:39Z",
-        "notes": "Messapp v1.3.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.3.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.3.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Android-v1.3.0.apk",
-            "size": 6550720
-          },
-          {
-            "name": "MessApp-Linux-v1.3.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Linux-v1.3.0.AppImage",
-            "size": 83339768
-          },
-          {
-            "name": "MessApp-Linux-v1.3.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Linux-v1.3.0.deb",
-            "size": 5120198
-          },
-          {
-            "name": "MessApp-Linux-v1.3.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Linux-v1.3.0.sig",
-            "size": 420
-          },
-          {
-            "name": "MessApp-Windows-v1.3.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Windows-v1.3.0.exe",
-            "size": 4070522
-          },
-          {
-            "name": "MessApp-Windows-v1.3.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.3.0/MessApp-Windows-v1.3.0.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.2.0",
-        "date": "2026-11-01T09:49:53Z",
-        "notes": "Messapp v1.2.0",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.2.0",
-        "assets": [
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/latest.json",
-            "size": 1261
-          },
-          {
-            "name": "MessApp-Android-v1.2.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Android-v1.2.0.apk",
-            "size": 6537998
-          },
-          {
-            "name": "MessApp-Linux-v1.2.0.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Linux-v1.2.0.AppImage",
-            "size": 83327480
-          },
-          {
-            "name": "MessApp-Linux-v1.2.0.deb",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Linux-v1.2.0.deb",
-            "size": 5110686
-          },
-          {
-            "name": "MessApp-Linux-v1.2.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Linux-v1.2.0.sig",
-            "size": 420
-          },
-          {
-            "name": "MessApp-Windows-v1.2.0.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Windows-v1.2.0.exe",
-            "size": 4057282
-          },
-          {
-            "name": "MessApp-Windows-v1.2.0.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.2.0/MessApp-Windows-v1.2.0.sig",
-            "size": 416
-          }
-        ]
-      },
-      {
-        "tag": "v1.1.0",
-        "date": "2026-10-28T03:24:58Z",
-        "notes": "Messapp v1.1.0 for Windows and Android.",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/messapp-v1.1.0",
-        "assets": [
-          {
-            "name": "messapp-1.1.0.apk",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.1.0/messapp-1.1.0.apk",
-            "size": 3140384
-          },
-          {
-            "name": "messapp_1.1.0_x64-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/messapp-v1.1.0/messapp_1.1.0_x64-setup.exe",
-            "size": 3286033
-          }
-        ]
-      }
-    ],
     "Shaiyon69/Skibidevs:chimaera-": [
+      {
+        "tag": "v3.0.2",
+        "date": "2026-12-23T05:58:20Z",
+        "notes": "## New\n\n- Restore profile and library after sign-in\n- Tell Android users when a new APK is out\n- Add files, voice, GIFs, effects, search, themes and link previews\n- Add chat push, store sign-in pages and new icons\n- Add a phone settings list and group the cards\n- Open pages sooner and show Steam news\n- Add PC remote, smart collections, stats and quick search\n- Rework the profile layout and add a phone version\n- Match loading placeholders to the loaded pages\n- Capture game windows on Linux under niri\n- Stop when the disk is full\n- Fill Home rows from Steam store search\n- Phone layout for the Android build\n- Merge the catalogue into Home and show prices\n- Show store rows, prices and Steam search\n- Add price tags, currency picker and store row hooks\n- Open friend profiles and unread chats from notifications\n- Tint cards and rows from their artwork\n- Smooth out motion and cut render work\n- Add Steam prices, wishlist, catalogue search and PC checks\n- Render markdown and code blocks in chat messages\n- Chats and groups lists in the Friends tab\n- Group chats in the Friends tab\n- Group images, membership lines and safer group sends\n- Restore group sessions from backup on a wiped PC\n- Add encrypted group chats in the Rust chat core\n- Switch chats to the new format once both people are ready\n- Send, receive, restore and copy old DMs in the new format\n- Add sealed local store and first-device E2EE setup\n- Read PS3 trophies from RPCS3\n- Keep the PC awake while downloading and add a tray menu\n- Add a custom order set by dragging or Alt and arrow keys\n- Show download state on the Downloads button\n- Add search, sort and click-to-reveal hidden descriptions\n\n## Fixed\n\n- Show pictures for every restored game\n- Skip hidden games in price checks\n- Count only your own family playtime\n- Load and list BepInEx mods and close the Nexus window after an install\n- Leave converted local URLs alone\n- Show device removal errors, ask again after a new recovery code\n- Let the recovery code finish a restore that stopped half way\n- Keep group room keys out of history and backup\n- Restart downloads after sleep or a network change\n- Do not restore a source removed during a sync\n- Use one current browser user agent\n- Keep family games when the family library fails to load\n- Keep downloads out of temp and resume without losing peers\n- Move the update notice beside the app name\n\n## Faster\n\n- Decode covers faster in dev builds\n- Stop previews and image downloads from holding up sends\n- Share friends, rooms and last-message loads between callers\n- Reuse one HTTP client for every Supabase call\n- Open chats and react without waiting on the server\n\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v3.0.2",
+        "assets": [
+          {
+            "name": "chimaera-3.0.2-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-amd64.AppImage",
+            "size": 59664888
+          },
+          {
+            "name": "chimaera-3.0.2-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-3.0.2-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-setup.exe",
+            "size": 44807525
+          },
+          {
+            "name": "chimaera-3.0.2-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "chimaera-3.0.2.apk",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2.apk",
+            "size": 45777765
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/latest.json",
+            "size": 1404
+          }
+        ]
+      },
       {
         "tag": "v3.0.0",
         "date": "2026-12-23T04:26:42Z",
@@ -828,44 +444,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.0/latest.json",
             "size": 1867
-          }
-        ]
-      },
-      {
-        "tag": "v2.6.0",
-        "date": "2026-12-04T11:58:51Z",
-        "notes": "## New\n\n- Add the nxm link handler and FOMOD installer\n- Deploy REDmods and add Cyberpunk launch needs\n- Add Nexus Mods games to the Mod Manager\n- Add a Mod Manager page for Thunderstore games\n\n## Fixed\n\n- Keep copy times and retry a REDmod run that died\n- Take the Web API token from the login cookie\n- Report a failed SMAPI update as failed\n- Stop a repeat Nexus app import from emptying mod files\n- Let HTML5 drag events through the main webview\n- Stop forcing PROTON_LOG on every launch\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.6.0",
-        "assets": [
-          {
-            "name": "chimaera-2.6.0-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-amd64.AppImage",
-            "size": 56019448
-          },
-          {
-            "name": "chimaera-2.6.0-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.6.0-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-setup.exe",
-            "size": 44420973
-          },
-          {
-            "name": "chimaera-2.6.0-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/chimaera-2.6.0-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/Chimaera-Setup.exe",
-            "size": 4747776
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/latest.json",
-            "size": 1800
           }
         ]
       }
