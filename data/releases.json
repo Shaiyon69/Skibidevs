@@ -485,6 +485,49 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v3.0.0",
+        "date": "2026-12-23T04:26:42Z",
+        "notes": "## New\n\n- Add files, voice, GIFs, effects, search, themes and link previews\n- Add chat push, store sign-in pages and new icons\n- Add a phone settings list and group the cards\n- Open pages sooner and show Steam news\n- Add PC remote, smart collections, stats and quick search\n- Rework the profile layout and add a phone version\n- Match loading placeholders to the loaded pages\n- Capture game windows on Linux under niri\n- Stop when the disk is full\n- Fill Home rows from Steam store search\n- Phone layout for the Android build\n- Merge the catalogue into Home and show prices\n- Show store rows, prices and Steam search\n- Add price tags, currency picker and store row hooks\n- Open friend profiles and unread chats from notifications\n- Tint cards and rows from their artwork\n- Smooth out motion and cut render work\n- Add Steam prices, wishlist, catalogue search and PC checks\n- Render markdown and code blocks in chat messages\n- Chats and groups lists in the Friends tab\n- Group chats in the Friends tab\n- Group images, membership lines and safer group sends\n- Restore group sessions from backup on a wiped PC\n- Add encrypted group chats in the Rust chat core\n- Switch chats to the new format once both people are ready\n- Send, receive, restore and copy old DMs in the new format\n- Add sealed local store and first-device E2EE setup\n- Read PS3 trophies from RPCS3\n- Keep the PC awake while downloading and add a tray menu\n- Add a custom order set by dragging or Alt and arrow keys\n- Show download state on the Downloads button\n- Add search, sort and click-to-reveal hidden descriptions\n\n## Fixed\n\n- Skip hidden games in price checks\n- Count only your own family playtime\n- Load and list BepInEx mods and close the Nexus window after an install\n- Leave converted local URLs alone\n- Show device removal errors, ask again after a new recovery code\n- Let the recovery code finish a restore that stopped half way\n- Keep group room keys out of history and backup\n- Restart downloads after sleep or a network change\n- Do not restore a source removed during a sync\n- Use one current browser user agent\n- Keep family games when the family library fails to load\n- Keep downloads out of temp and resume without losing peers\n- Move the update notice beside the app name\n\n## Faster\n\n- Decode covers faster in dev builds\n- Stop previews and image downloads from holding up sends\n- Share friends, rooms and last-message loads between callers\n- Reuse one HTTP client for every Supabase call\n- Open chats and react without waiting on the server\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v3.0.0",
+        "assets": [
+          {
+            "name": "chimaera-3.0.0-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/chimaera-3.0.0-amd64.AppImage",
+            "size": 59648504
+          },
+          {
+            "name": "chimaera-3.0.0-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/chimaera-3.0.0-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-3.0.0-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/chimaera-3.0.0-setup.exe",
+            "size": 44790767
+          },
+          {
+            "name": "chimaera-3.0.0-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/chimaera-3.0.0-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "chimaera-3.0.0.apk",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/chimaera-3.0.0.apk",
+            "size": 45731969
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/Chimaera-Setup.exe",
+            "size": 4747776
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.0/latest.json",
+            "size": 3875
+          }
+        ]
+      },
+      {
         "tag": "v2.9.0",
         "date": "2026-12-19T00:18:45Z",
         "notes": "## New\n\n- Open mod lists and details instantly and fit small windows\n- Show page-shaped placeholders while loading\n- Add springy motion and reveal cards on scroll\n- Redesign the game launch window\n\n## Fixed\n\n- Run games added as .sh scripts and track their playtime\n\n## Faster\n\n- Preload pages and skip needless redraws\n- Stop one game's mod list download from blocking another\n- Load large game art faster by keeping scaled copies\n",
@@ -823,44 +866,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.6.0/latest.json",
             "size": 1800
-          }
-        ]
-      },
-      {
-        "tag": "v2.5.4",
-        "date": "2026-11-26T00:08:32Z",
-        "notes": "## New\n\n- Run Bloodborne and Horizon on Linux too\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.5.4",
-        "assets": [
-          {
-            "name": "chimaera-2.5.4-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/chimaera-2.5.4-amd64.AppImage",
-            "size": 54987256
-          },
-          {
-            "name": "chimaera-2.5.4-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/chimaera-2.5.4-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.5.4-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/chimaera-2.5.4-setup.exe",
-            "size": 41861655
-          },
-          {
-            "name": "chimaera-2.5.4-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/chimaera-2.5.4-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/Chimaera-Setup.exe",
-            "size": 4748288
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.5.4/latest.json",
-            "size": 1347
           }
         ]
       }
