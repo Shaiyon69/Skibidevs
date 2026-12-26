@@ -1,15 +1,15 @@
 {
-  "version": "3.1.1",
-  "notes": "## New\n\n- Open a friend's profile from chats and member lists",
-  "pub_date": "2026-12-26T04:44:42.788Z",
+  "version": "3.1.2",
+  "notes": "## Fixed\n\n- Show the right current and last played game\n\n## Faster\n\n- Open chats without waiting for a running sync\n- Show the last known groups and servers at once\n- Open a friend's profile from saved data",
+  "pub_date": "2026-12-26T08:12:35.286Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZaktOdjlsVlJFcmxWdFFTdDN1dkNCaGoyVzVmeFJJRkN4M1lDcHZBZWpXKzJmRXFkN0FzWWc5RGhtSndmUWFEanVuL2pRcFBpa3NPZVhuaTdoRmZpcUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMTQ2CWZpbGU6Q2hpbWFlcmFfMy4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS4xCmUwTnhCblI1Ykp5MXVBSmd0OHViU0x3RFRVdVRycDlza2xZQUkvalh6VEdiZ2x5NkthdHc4VkZ3YVJkcFlYdlp5RkdTMjVMSFk3bklMbDM2VkF3ZERBPT0K",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakhFa054UmczemFjampFaFMyYkNjRmZMdkptcC9ROHNLOTMwK2VXNThGMStlU2FjOWRBb3JnRjUxTklObk1FT0dPd25CNk1Yb3JsNHNyN2FuREFVTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcyNjM5CWZpbGU6Q2hpbWFlcmFfMy4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS4yCk5tVmkwNzkxT0dFUnJ1QUVlV1FNOW4zcm5Ub01RY0ZkUEVEc0g2YWdGNm5oRFlGKzFzNmt2T3ZXZGRlSnJZY0RpamtCNXVSQUVSY3pUWlYzQUtSR0NRPT0K",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.2/chimaera-3.1.2-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakJEanZDYmhaWUsvdzloYjg1Yyt6ZlZIeStBNGVXMGM0cEEzckhNL2NKdTZIYWl3ZElUOFIycVIzUVdNaFd1TDdSb1A4c01pRnFNbzdiSEc0VEJVOGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU5ODY2CWZpbGU6Q2hpbWFlcmFfMy4xLjFfYW1kNjQuQXBwSW1hZ2UKVkh4cEtER3dCSk5KV292NTBzL2ZpSFF2cm5ZVlNnNmVOeDJTWUMzT1FuV1lqak1WRVJZSUJQZE9yblcyWEllcW5EYm42S1p5cWxjK1h4c0dweWZRRGc9PQo=",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakRUS1A5NTUrQ1dCSmVGWU4xbkdGSmZ1akp5TVdSR2MxZzU4YVpabnNyMndWU1U3bkswdlVBSXQvQzgzZUM4WU9tc05WaU5uTW4rMGYzYXJQSzRMV3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjcyNDQ2CWZpbGU6Q2hpbWFlcmFfMy4xLjJfYW1kNjQuQXBwSW1hZ2UKZjVhMkxOelplVGJKcGR1blk5Ky9ueWNKdXdVSCtLN1MzT2NEalNNSkpFTnZvWTdSU2lHQ0k3NGVJQ252V21ZOVR3cWIzTUpKUXh0MXlIcUxNZ3o0QWc9PQo=",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.2/chimaera-3.1.2-amd64.AppImage"
     }
   }
 }
