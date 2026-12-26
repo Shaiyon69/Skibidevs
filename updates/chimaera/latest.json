@@ -1,15 +1,15 @@
 {
-  "version": "3.0.2",
-  "notes": "## New\n\n- Restore profile and library after sign-in\n\n## Fixed\n\n- Show pictures for every restored game",
-  "pub_date": "2026-12-23T05:35:15.954Z",
+  "version": "3.1.0",
+  "notes": "## New\n\n- Block ads and trackers in the browser\n- Show emoji, photos, videos and link cards in chats\n- Show achievements on the Continue playing card\n- Add a call grid with a focused tile\n- Show active friends in every tab and color statuses\n- Show game logos at an even size\n- Follow the game and keep the browser page\n- Change the default keys to Ctrl+F1 and Ctrl+F2\n- Sign what a device says in a call\n- Add an in-game overlay, HUD and pinned screens\n- Use icon filters and show the PC button on every game\n- Add a wishlist page and endless catalogue scroll\n- Put friends at the top and size the row to their number\n- Add servers with channels, roles, invites and voice\n- Add voice and video calls with ringing on phones\n- Unsend messages everywhere, send any file and load chats early\n- Show game art and tint cards from it\n- Take and browse game screenshots\n- Back up and restore emulator saves\n- Add an Open on Steam button for free and owned games\n- Add endless scroll and wide cards on the phone\n- Add block, mute, forward, report, status and account tools\n- Add pins, file lists, image cache and account deletion\n- Silence push for muted chats\n- Play games on the PC from the phone\n\n## Fixed\n\n- Fit the What's new panel on phones\n- Stop quick search from jumping\n- Keep the top bar below the status bar\n- Load a picture again after a cut-off save\n- Do not wrap a cached address twice\n- Say 1 minute, not 1 minutes\n- Fall back to the home Downloads folder\n- Free the web process after each Steam session check\n- Keep the unread dot visible on the active tab\n- Correct the profile data text\n- Ignore paid edition sales on free games\n- Keep the Steam sign-in complete\n- Retry failed prices and store rows\n- Show pictures for every restored game\n\n## Faster\n\n- Free closed webviews and load fewer pictures and videos\n- Load Bloodborne and Horizon art online instead of packing it",
+  "pub_date": "2026-12-26T04:21:09.824Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakR0TE9BNU16UWtObk1CRVp3a1VoMEhrMmlNR2JKU3hyOTFnWURGWk9ZNFBkMjV4OEY3clV5TzNTSHA3bkpmYVNvWENyYW54dnpXUTRMK2hVZjB0eUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzOTg3CWZpbGU6Q2hpbWFlcmFfMy4wLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMC4yClVUd2FGZS90UTZvTWZqSGlPQ0tvclRuMWZnSElrR0E4VkRBcXUwaXZnYlZMaDNPY3ZxOERZVEtDekJMcUFrVkh1YmE4UTVDVVRHOTN4ajkyVTk4UUJ3PT0K",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakZKRGZERUVvdFR6RGp2azJ2Q3F4WnFpMmF0Q1NMaXdydGhHb0pmQlFKRnMwRTdXS1lBZUJDMFlkV29Qc2NGaW5mK1BTVmNra3l4cHh5V2lBb1lxaWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU4NDIyCWZpbGU6Q2hpbWFlcmFfMy4xLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjMuMS4wCmNGVnNwOTRjWmwzcTU4bHZicEZuKzh1REFVeHh4SXlQZkUxV3ZXN2xIaE1adlBjbDhCeHJEUUxuMHlrVXlXWUI1ZlZudVNpVDQvaDZKL1NqSnVZTUFnPT0K",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.0/chimaera-3.1.0-setup.exe"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZaks0c2ZYUUxCL25BMFBQeGlqakhYaWVHOWR4aDhENytRRldSNFhadTFDeVY3UDJ2cmU5K1E3dSs2YWdpNlAxNWZVcW1sVHB0WUlmTkxEMlNpNUcvd0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDAzNTY2CWZpbGU6Q2hpbWFlcmFfMy4wLjJfYW1kNjQuQXBwSW1hZ2UKR2RUb3lOclZrVS9oU2lWcnZ1NkhDeWZDUmZ6VVFyYjV6NC9sdFZTY1Irb3pnZjR4NmpDYVpGUkpuNCtHMjRJNk0rWnN2ZEN1dVRSQmRtUGtlbHIxRFE9PQo=",
-      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.0.2/chimaera-3.0.2-amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ3dYTUppWGlZakhOaVNSbkRHcHVDRUpSVE51eml6UEhhTzkwbGhnZ1BxZWE1T1hNaUxlaFNDRGJIVmNXK3Uva3dUejRteEZZdk9jM2dPbFRyVXhLMjl1TmRVWWVxMkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU3NjcxCWZpbGU6Q2hpbWFlcmFfMy4xLjBfYW1kNjQuQXBwSW1hZ2UKR2Zxd0JKcXZUM2Jrb0xlUFBTeVhLbS9NU2l2dzJmQjgvVTU0MWxOS25oamtNMnRkYThETWRXcnB5bEhiTnZ5Q1RZK1pBczJDOURkRVowbDFBdHJEQVE9PQo=",
+      "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.0/chimaera-3.1.0-amd64.AppImage"
     }
   }
 }
