@@ -58,6 +58,49 @@
     ],
     "Shaiyon69/Skibidevs:chimaera-": [
       {
+        "tag": "v3.1.1",
+        "date": "2026-12-26T04:44:46Z",
+        "notes": "## New\n\n- Open a friend's profile from chats and member lists\n",
+        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v3.1.1",
+        "assets": [
+          {
+            "name": "chimaera-3.1.1-amd64.AppImage",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-amd64.AppImage",
+            "size": 47008248
+          },
+          {
+            "name": "chimaera-3.1.1-amd64.AppImage.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-amd64.AppImage.sig",
+            "size": 420
+          },
+          {
+            "name": "chimaera-3.1.1-setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-setup.exe",
+            "size": 35013230
+          },
+          {
+            "name": "chimaera-3.1.1-setup.exe.sig",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1-setup.exe.sig",
+            "size": 436
+          },
+          {
+            "name": "chimaera-3.1.1.apk",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/chimaera-3.1.1.apk",
+            "size": 41651465
+          },
+          {
+            "name": "Chimaera-Setup.exe",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/Chimaera-Setup.exe",
+            "size": 4709376
+          },
+          {
+            "name": "latest.json",
+            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v3.1.1/latest.json",
+            "size": 1359
+          }
+        ]
+      },
+      {
         "tag": "v3.1.0",
         "date": "2026-12-26T04:21:13Z",
         "notes": "## New\n\n- Block ads and trackers in the browser\n- Show emoji, photos, videos and link cards in chats\n- Show achievements on the Continue playing card\n- Add a call grid with a focused tile\n- Show active friends in every tab and color statuses\n- Show game logos at an even size\n- Follow the game and keep the browser page\n- Change the default keys to Ctrl+F1 and Ctrl+F2\n- Sign what a device says in a call\n- Add an in-game overlay, HUD and pinned screens\n- Use icon filters and show the PC button on every game\n- Add a wishlist page and endless catalogue scroll\n- Put friends at the top and size the row to their number\n- Add servers with channels, roles, invites and voice\n- Add voice and video calls with ringing on phones\n- Unsend messages everywhere, send any file and load chats early\n- Show game art and tint cards from it\n- Take and browse game screenshots\n- Back up and restore emulator saves\n- Add an Open on Steam button for free and owned games\n- Add endless scroll and wide cards on the phone\n- Add block, mute, forward, report, status and account tools\n- Add pins, file lists, image cache and account deletion\n- Silence push for muted chats\n- Play games on the PC from the phone\n\n## Fixed\n\n- Fit the What's new panel on phones\n- Stop quick search from jumping\n- Keep the top bar below the status bar\n- Load a picture again after a cut-off save\n- Do not wrap a cached address twice\n- Say 1 minute, not 1 minutes\n- Fall back to the home Downloads folder\n- Free the web process after each Steam session check\n- Keep the unread dot visible on the active tab\n- Correct the profile data text\n- Ignore paid edition sales on free games\n- Keep the Steam sign-in complete\n- Retry failed prices and store rows\n- Show pictures for every restored game\n\n## Faster\n\n- Free closed webviews and load fewer pictures and videos\n- Load Bloodborne and Horizon art online instead of packing it\n",
@@ -411,44 +454,6 @@
             "name": "latest.json",
             "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.2/latest.json",
             "size": 1415
-          }
-        ]
-      },
-      {
-        "tag": "v2.7.1",
-        "date": "2026-12-06T03:24:28Z",
-        "notes": "## Fixed\n\n- Pass bare event payloads through the electron shim\n",
-        "url": "https://github.com/Shaiyon69/Skibidevs/releases/tag/chimaera-v2.7.1",
-        "assets": [
-          {
-            "name": "chimaera-2.7.1-amd64.AppImage",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage",
-            "size": 59308536
-          },
-          {
-            "name": "chimaera-2.7.1-amd64.AppImage.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-amd64.AppImage.sig",
-            "size": 420
-          },
-          {
-            "name": "chimaera-2.7.1-setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe",
-            "size": 44456215
-          },
-          {
-            "name": "chimaera-2.7.1-setup.exe.sig",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/chimaera-2.7.1-setup.exe.sig",
-            "size": 436
-          },
-          {
-            "name": "Chimaera-Setup.exe",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/Chimaera-Setup.exe",
-            "size": 4747776
-          },
-          {
-            "name": "latest.json",
-            "url": "https://github.com/Shaiyon69/Skibidevs/releases/download/chimaera-v2.7.1/latest.json",
-            "size": 1360
           }
         ]
       }
